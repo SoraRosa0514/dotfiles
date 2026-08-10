@@ -117,3 +117,4 @@ if ! shopt -oq posix; then
 fi
 export NEMU_HOME=/home/sorarosa/ysyx-workbench/nemu
 export AM_HOME=/home/sorarosa/ysyx-workbench/abstract-machine
+export PS1="\[\033[01;35m\]\t\[\033[00m\] \[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\\$ "

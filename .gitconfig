@@ -1,0 +1,12 @@
+[user]
+	name = SoraRosa0514
+	email = xilomty@qq.com
+[core]
+	editor = vim
+	excludesfile = /home/sorarosa/.gitignore_global
+[color]
+	ui = true
+[http]
+	sslBackend = gnutls
+[alias]
+	graph = log --all --graph --decorate --oneline
